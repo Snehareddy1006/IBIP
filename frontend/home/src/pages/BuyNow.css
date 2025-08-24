@@ -1,0 +1,147 @@
+/* Main container layout */
+.checkout-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 30px;
+  font-family: 'Segoe UI', sans-serif;
+  
+}
+
+/* Left form section */
+.form-section {
+  flex: 2;
+  background:linear-gradient(skyblue,blue,white) ;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Cart summary */
+.cart-summary {
+  flex: 1;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  height: fit-content;
+}
+
+.cart-summary ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.cart-summary li {
+  margin-bottom: 10px;
+}
+
+/* Input groups */
+.row {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+input,
+select {
+  padding: 10px;
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Username input group with "@" */
+.input-group {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.input-group-text {
+  background-color: #eee;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-right: none;
+  border-radius: 6px 0 0 6px;
+}
+
+.input-group input {
+  border-radius: 0 6px 6px 0;
+  border-left: none;
+}
+
+/* Checkbox group */
+.checkbox-group {
+  margin: 15px 0;
+}
+
+.checkbox-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 14px;
+}
+
+/* Payment methods */
+.payment-methods {
+  display: flex;
+  gap: 25px;
+  margin-bottom: 15px;
+  font-size: 14px;
+}
+
+/* Buttons */
+.btn-blue {
+  background-color: #007bff;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-right: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: #0056b3;
+}
+
+.btn-yellow {
+  background-color: #ffc107;
+  color: black;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-yellow:hover {
+  background-color: #e0a800;
+}
+
+/* Validation message */
+p {
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .checkout-container {
+    flex-direction: column;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+}

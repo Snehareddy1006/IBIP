@@ -1,0 +1,62 @@
+.orders-container {
+  padding: 30px;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('https://i.pinimg.com/736x/fe/15/d5/fe15d5681038709c6f14bc5b9ba41246.jpg');
+}
+
+.orders-title {
+  font-size: 24px;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.back-products-btn {
+  background: #007bff;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 25px;
+}
+
+.orders-grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+}
+
+.order-card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.order-card h4 {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+.order-items {
+  list-style: none;
+  padding-left: 0;
+  margin: 10px 0;
+  font-size: 15px;
+}
+
+.btn-download {
+  background-color: #28a745;
+  color: #fff;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.btn-download:hover {
+  background-color: #218838;
+}
